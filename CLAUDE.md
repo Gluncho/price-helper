@@ -48,7 +48,14 @@ All three run on the same platform: Next.js product pages with the product JSON 
 - Cross-store matching (canonical_id) is not built yet. Plan: model codes from names
   and Elite's description; Claude only for leftovers.
 
+## Product direction (from the owner)
+
+People use it to check one product's price history and compare its price across
+stores. So cross-store matching is the next big piece after data collection.
+
 ## Status log
 
 - 2026-12-01: Project created. Parser, scraper, health checks, verdict logic and tests
   written and passing against sample pages built from real store data. Not yet deployed.
+- 2026-12-01: Added `search` / `history` commands, one-command server setup
+  (`deploy/setup.sh`, `deploy/first_run.sh`). Pushed to GitHub. Waiting for a server.

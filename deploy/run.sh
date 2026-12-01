@@ -3,6 +3,7 @@
 # publish reports. Usage: deploy/run.sh [discover]
 set -uo pipefail
 cd "$(dirname "$0")/.."
+[[ -f ~/.profile ]] && source ~/.profile
 source .venv/bin/activate
 export PYTHONUNBUFFERED=1
 mkdir -p logs

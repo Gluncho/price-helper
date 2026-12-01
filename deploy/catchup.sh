@@ -4,6 +4,7 @@
 # missing data instead of a full day.
 set -uo pipefail
 cd "$(dirname "$0")/.."
+[[ -f ~/.profile ]] && source ~/.profile
 source .venv/bin/activate
 
 git fetch --quiet origin main || exit 0

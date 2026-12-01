@@ -1,6 +1,6 @@
 # Server timezone should be Asia/Tbilisi:  sudo timedatectl set-timezone Asia/Tbilisi
 # Install with: crontab deploy/crontab.example   (edit the path first)
-PW=/home/pricewatch/pricewatch
+PW=/home/pricewatch/price-helper
 
 # Sunday 05:30: read sitemaps, then the normal morning refresh
 30 5 * * 0      $PW/deploy/run.sh discover

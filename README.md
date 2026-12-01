@@ -1,61 +1,53 @@
-# PriceWatch Georgia
+# price-helper (PriceWatch Georgia)
 
 Price history for Georgian electronics stores (Zoommer, Alta, Elite), to tell
-real discounts from fake ones. See `CLAUDE.md` for how it works and the rules.
+real discounts from fake ones and compare prices across stores. See `CLAUDE.md`
+for how it works and the rules.
 
-## Server setup (once, about 20 minutes)
+## How it runs
 
-You need a small Linux server (1 vCPU / 1 GB RAM is plenty; any provider, about
-$5/month) and a private GitHub repo containing this code.
+Everything runs on a small rented Linux server (about $5/month from any
+provider, e.g. Hetzner or DigitalOcean; the cheapest Ubuntu plan is enough).
+Your own computer doesn't need to be on. Twice a day (05:30 and 17:30 Tbilisi
+time) the server visits each store's product pages, saves prices, checks its
+own health, publishes a health report, and backs up the database.
+
+## Setup (once)
+
+1. Rent a server with **Ubuntu**. The provider gives you an IP address and a root password or SSH key.
+2. On Windows, open **Terminal** and connect: `ssh root@<server-ip>`
+3. Paste this, with your email (stores see it, so they can contact you):
 
 ```bash
-# 1. User, timezone, tools
-sudo adduser --disabled-password pricewatch
-sudo timedatectl set-timezone Asia/Tbilisi
-sudo apt-get install -y git python3-venv sqlite3
+curl -fsSL https://raw.githubusercontent.com/Gluncho/price-helper/main/deploy/setup.sh | bash -s -- you@yourmail.com
+```
 
-# 2. Code
+That installs everything, runs the tests, and starts the **first full pass**:
+one visit to every product, which takes most of a day because we go slowly on
+purpose. When it finishes, the twice-daily schedule switches on by itself.
+
+4. Follow the last instructions the script prints (adding a deploy key on
+   GitHub), so the server can publish health reports for the daily agent.
+
+## Looking at the data
+
+Connect with `ssh root@<server-ip>`, then:
+
+```bash
 sudo -iu pricewatch
-git clone git@github.com:<you>/pricewatch.git && cd pricewatch
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-python -m pytest -q                      # should print: 22 passed
+cd price-helper && source .venv/bin/activate
 
-# 3. Identify yourself to the stores (shown in our User-Agent)
-echo 'export PRICEWATCH_CONTACT="you@yourmail.com"' >> ~/.bashrc && source ~/.bashrc
+python -m pricewatch stats                                   # how much is collected
+python -m pricewatch search "pixel 11"                       # find a product in all stores
+python -m pricewatch history https://zoommer.ge/...-p54361   # its price over time
+python -m pricewatch verdict https://zoommer.ge/...-p54361   # is today's discount real?
+cat reports/health/$(date +%F).md                            # today's health report
 ```
 
-The server needs push access to the repo (only for the `health-reports` branch):
-add a deploy key with write access in GitHub, under Settings > Deploy keys.
+Verdicts need about 3 weeks of history before they say anything.
 
-## First run (takes most of a day; start it in the morning)
+## Backups
 
-```bash
-python -m pricewatch discover            # a few minutes: reads all sitemaps
-# Visit every known product once to learn which are live. Alta and Elite take
-# 8-10 hours each at our polite speed, so run them in the background:
-for s in zoommer alta elite; do
-  nohup python -m pricewatch refresh $s --full --budget 43200 > logs/first-$s.log 2>&1 &
-done
-python -m pricewatch stats               # check progress any time
-```
-
-When those finish:
-
-```bash
-python -m pricewatch health              # should say: health: ok
-crontab deploy/crontab.example           # edit PW= path first
-```
-
-From then on it runs at 05:30 and 17:30 every day, reads sitemaps on Sundays,
-publishes health reports to the `health-reports` branch, and backs up the
-database daily into `backups/`. Copy `backups/` off the server now and then:
-the price history is the whole value of this project.
-
-## Useful commands
-
-```bash
-python -m pricewatch stats
-python -m pricewatch verdict zoommer 54361     # is this product's discount real?
-cat reports/health/$(date +%F).md
-```
+The database is copied daily to `backups/` (last 14 days kept). Copy that
+folder off the server now and then: the price history is the whole value of
+this project.
