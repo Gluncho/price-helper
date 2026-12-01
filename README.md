@@ -77,6 +77,7 @@ Verdicts need about 3 weeks of history before they say anything.
 
 ## Backups
 
-The database is copied daily to `backups/` (last 14 days kept). Copy that
-folder off the server now and then: the price history is the whole value of
-this project.
+The database is copied daily to `backups/` on the server (last 14 days kept),
+and once a week the newest copy is pushed to the `db-backup` branch of this
+repo, so the price history survives even if the server dies. Restore steps are
+at the top of `deploy/offsite_backup.sh`.

@@ -63,3 +63,6 @@ stores. So cross-store matching is the next big piece after data collection.
   owner's browser; saved as tests/fixtures/real_2026-12-01.json. Added `refresh --limit N`.
 - 2026-12-01: Repo stays private. Server setup uses a GitHub deploy key (read + write) for
   cloning and for pushing health reports; see README.
+- 2026-12-01: Deployed on a Hetzner cloud server (cpx02); first full pass started 20:52.
+  Weekly off-site DB copy to the `db-backup` branch (deploy/offsite_backup.sh, called
+  from backup_db.sh; single commit, force-pushed). Restore steps are in that script.

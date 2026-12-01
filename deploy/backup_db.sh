@@ -14,3 +14,4 @@ src.backup(dst); dst.close(); src.close()
 PY
 gzip -f "backups/pricewatch-$STAMP.db"
 find backups -name 'pricewatch-*.db.gz' -mtime +14 -delete
+deploy/offsite_backup.sh || echo "off-site backup failed"
