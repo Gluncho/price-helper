@@ -66,3 +66,9 @@ stores. So cross-store matching is the next big piece after data collection.
 - 2026-12-01: Deployed on a Hetzner cloud server (cpx02); first full pass started 20:52.
   Weekly off-site DB copy to the `db-backup` branch (deploy/offsite_backup.sh, called
   from backup_db.sh; single commit, force-pushed). Restore steps are in that script.
+- 2026-12-01 22:45: BLOCKED. From the Hetzner server, all three stores answer 403 (Cloudflare)
+  even for sitemaps; pages load fine from the owner's home browser. Per rule 1 we stopped.
+  Do not route around this (no residential proxies, no browser User-Agent, no running the
+  scraper from a home connection to dodge the check). Waiting on the owner's decision;
+  the clean path is asking the stores to allow our server. Also fixed: report publishing
+  (server had no git identity) and blocked sitemaps now report as `blocked`.

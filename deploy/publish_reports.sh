@@ -4,6 +4,13 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 WT=.reports-worktree
+# The server has no git identity of its own; name its commits explicitly.
+export GIT_AUTHOR_NAME=pricewatch-server GIT_AUTHOR_EMAIL=server@pricewatch.invalid
+export GIT_COMMITTER_NAME=pricewatch-server GIT_COMMITTER_EMAIL=server@pricewatch.invalid
+# A half-created worktree from an earlier failed run: start over.
+if [[ -d "$WT" ]] && { [[ ! -e "$WT/.git" ]] || ! git -C "$WT" rev-parse --verify -q HEAD >/dev/null; }; then
+  git worktree remove --force "$WT" 2>/dev/null || rm -rf "$WT"; git worktree prune
+fi
 
 if [[ ! -d "$WT" ]]; then
   if git ls-remote --exit-code --heads origin health-reports >/dev/null 2>&1; then

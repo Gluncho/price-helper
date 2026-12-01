@@ -116,3 +116,12 @@ def test_time_budget_is_respected(conn, client_for):
 
 def test_no_runs_is_critical(conn):
     assert run_health(conn, ["elite"], write=False)["level"] == "critical"
+
+
+def test_blocked_sitemap_counts_as_blocked(conn, client_for):
+    client, _ = client_for({Z.sitemap_index: (403, CLOUDFLARE_BLOCK)})
+    out = discover(conn, Z, client)
+    assert out["stopped_reason"].startswith("blocked")
+    refresh(conn, Z, client, budget_seconds=60)
+    codes = {i["code"] for i in run_health(conn, ["zoommer"])["stores"][0]["issues"]}
+    assert "blocked" in codes and "discover_failed" not in codes

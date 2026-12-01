@@ -76,7 +76,11 @@ def check_store(conn, store_id: str) -> dict:
         "SELECT discovered, stopped_reason FROM runs WHERE store_id=? AND kind='discover' "
         "AND finished_at IS NOT NULL ORDER BY id DESC LIMIT 2", (store_id,)).fetchall()
     if disc and disc[0]["stopped_reason"]:
-        add("critical", "discover_failed", f"Sitemap discovery failed: {disc[0]['stopped_reason']}")
+        if disc[0]["stopped_reason"].startswith("blocked"):
+            add("critical", "blocked", "The store refused our sitemap requests "
+                f"({disc[0]['stopped_reason']}). Do not try to get around this; a human must decide.")
+        else:
+            add("critical", "discover_failed", f"Sitemap discovery failed: {disc[0]['stopped_reason']}")
     if len(disc) == 2 and disc[1]["discovered"]:
         d = 1 - (disc[0]["discovered"] or 0) / disc[1]["discovered"]
         if d > MAX_SITEMAP_DROP:
