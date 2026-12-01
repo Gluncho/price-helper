@@ -45,6 +45,7 @@ def main(argv=None):
         if name == "refresh":
             p.add_argument("--full", action="store_true")
             p.add_argument("--budget", type=int, help="seconds per store")
+            p.add_argument("--limit", type=int, help="visit at most N products (test runs)")
     sub.add_parser("health")
     s = sub.add_parser("search")
     s.add_argument("text")
@@ -64,7 +65,8 @@ def main(argv=None):
             if args.cmd == "discover":
                 out = discover(conn, store)
             else:
-                out = refresh(conn, store, full=args.full, budget_seconds=args.budget)
+                out = refresh(conn, store, full=args.full, budget_seconds=args.budget,
+                              limit=args.limit)
             print(sid, json.dumps(out, ensure_ascii=False))
         return 0
 

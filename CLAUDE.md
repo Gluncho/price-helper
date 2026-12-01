@@ -59,3 +59,5 @@ stores. So cross-store matching is the next big piece after data collection.
   written and passing against sample pages built from real store data. Not yet deployed.
 - 2026-12-01: Added `search` / `history` commands, one-command server setup
   (`deploy/setup.sh`, `deploy/first_run.sh`). Pushed to GitHub. Waiting for a server.
+- 2026-12-01: Verified on 10 real products (4 Zoommer, 3 Alta, 3 Elite) fetched through the
+  owner's browser; saved as tests/fixtures/real_2026-12-01.json. Added `refresh --limit N`.

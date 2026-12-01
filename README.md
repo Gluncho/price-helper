@@ -12,6 +12,22 @@ Your own computer doesn't need to be on. Twice a day (05:30 and 17:30 Tbilisi
 time) the server visits each store's product pages, saves prices, checks its
 own health, publishes a health report, and backs up the database.
 
+## Quick test on your own PC (5 minutes, optional)
+
+Runs the real script against the live stores for 10 products, at the same slow
+pace the server uses. Needs Python 3.11+ (python.org) and Git. In Windows Terminal:
+
+```powershell
+git clone https://github.com/Gluncho/price-helper
+cd price-helper
+python -m pip install -r requirements.txt
+$env:PRICEWATCH_CONTACT = "you@yourmail.com"
+python -m pricewatch discover zoommer          # reads Zoommer's sitemaps (about 2 minutes)
+python -m pricewatch refresh zoommer --limit 10
+python -m pricewatch stats
+python -m pricewatch search "iphone"
+```
+
 ## Setup (once)
 
 1. Rent a server with **Ubuntu**. The provider gives you an IP address and a root password or SSH key.

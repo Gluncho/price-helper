@@ -100,7 +100,7 @@ def _queue(conn, store_id: str, limit_inactive: int, full: bool):
 
 def refresh(conn, store: config.StoreConfig, client: PoliteClient | None = None,
             full: bool = False, budget_seconds: int | None = None,
-            clock=time.monotonic) -> dict:
+            clock=time.monotonic, limit: int | None = None) -> dict:
     """Visit product pages and record prices, within a time budget.
 
     full=True visits every known product (first run / weekly re-classification).
@@ -110,6 +110,8 @@ def refresh(conn, store: config.StoreConfig, client: PoliteClient | None = None,
     per_request = max(store.delay_seconds, 0.5)
     inactive_slots = int(budget / per_request * config.INACTIVE_BUDGET_SHARE)
     queue = _queue(conn, store.id, inactive_slots, full)
+    if limit is not None:
+        queue = queue[:limit]          # quick test runs
 
     run_id = start_run(conn, store.id, "refresh")
     counts = {"attempted": 0, "ok": 0, "not_found": 0, "parse_errors": 0,

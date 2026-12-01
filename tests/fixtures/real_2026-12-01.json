@@ -1,0 +1,44 @@
+{
+  "_note": "Real product data fetched from the three stores on 2026-12-01 (fields the parser reads). Pages are rebuilt around it in tests.",
+  "zoommer": {
+    "sitemap_index": ["https://zoommer.ge/sitemap/products/nintendo-c927.xml", "https://zoommer.ge/sitemap/category/nintendo-c927.xml"],
+    "sitemap": "https://zoommer.ge/sitemap/products/nintendo-c927.xml",
+    "sitemap_urls": [
+      "https://zoommer.ge/nintendo/dobe-switch-2-charging-dock-tns-3171-black-p52817",
+      "https://zoommer.ge/en/nintendo/dobe-switch-2-charging-dock-tns-3171-black-p52817",
+      "https://zoommer.ge/nintendo/nintendo-switch-2-game-yakuza-kiwami-3-dark-ties-p52051",
+      "https://zoommer.ge/en/nintendo/nintendo-switch-2-game-yakuza-kiwami-3-dark-ties-p52051",
+      "https://zoommer.ge/nintendo/dobe-switch-2-console-silicone-case-tns-3158-blue-p52825",
+      "https://zoommer.ge/en/nintendo/dobe-switch-2-console-silicone-case-tns-3158-blue-p52825",
+      "https://zoommer.ge/nintendo/dobe-switch-2-steering-wheel-black-with-orange-blue-buttons-tns-3195s-p52814",
+      "https://zoommer.ge/en/nintendo/dobe-switch-2-steering-wheel-black-with-orange-blue-buttons-tns-3195s-p52814"
+    ],
+    "page_type": "/[dynamic-page]/[name]",
+    "products": {
+      "https://zoommer.ge/nintendo/dobe-switch-2-charging-dock-tns-3171-black-p52817": {"id": 52817, "name": "DOBE Switch 2 Charging Dock TNS-3171 Black", "barCode": "ZOOM-039474", "price": 45, "previousPrice": 69, "hasDiscount": false, "isInStock": true, "description": null, "brandName": "DOBE", "categoryName": "Nintendo", "parentCategoryName": "Nintendo", "imageUrl": "https://s3.zoommer.ge/site/3fdf006f-7230-4493-bf9d-204b76d90b87_Thumb.jpeg"},
+      "https://zoommer.ge/nintendo/nintendo-switch-2-game-yakuza-kiwami-3-dark-ties-p52051": {"id": 52051, "name": "Nintendo Switch 2 Game Yakuza Kiwami 3 & Dark Ties", "barCode": "ZOOM-038974", "price": 149, "previousPrice": null, "hasDiscount": false, "isInStock": true, "description": null, "brandName": "Nintendo", "categoryName": "Nintendo", "parentCategoryName": "Nintendo", "imageUrl": "https://s3.zoommer.ge/site/07160c4d-2f69-4842-9799-ec80b92c67d5_Thumb.jpeg"},
+      "https://zoommer.ge/nintendo/dobe-switch-2-console-silicone-case-tns-3158-blue-p52825": {"id": 52825, "name": "DOBE Switch 2 Console Silicone Case TNS-3158 Blue", "barCode": "ZOOM-039480", "price": 29, "previousPrice": null, "hasDiscount": false, "isInStock": true, "description": null, "brandName": "DOBE", "categoryName": "Nintendo", "parentCategoryName": "Nintendo", "imageUrl": "https://s3.zoommer.ge/site/372c150d-bbda-473e-9d19-9c2e4b0fa9c0_Thumb.jpeg"},
+      "https://zoommer.ge/nintendo/dobe-switch-2-steering-wheel-black-with-orange-blue-buttons-tns-3195s-p52814": {"id": 52814, "name": "DOBE Switch 2 Steering Wheel Black with Orange-Blue Buttons TNS-3195S ", "barCode": "ZOOM-039471", "price": 29, "previousPrice": null, "hasDiscount": false, "isInStock": true, "description": null, "brandName": "DOBE", "categoryName": "Nintendo", "parentCategoryName": "Nintendo", "imageUrl": "https://s3.zoommer.ge/site/c6305ad3-a71b-42af-8a5c-d6201fa2e3ae_Thumb.jpeg"}
+    }
+  },
+  "alta": {
+    "sitemap_index": ["https://alta.ge/sitemap-pages.xml", "https://alta.ge/sitemap-products-4.xml"],
+    "sitemap": "https://alta.ge/sitemap-products-4.xml",
+    "page_type": "/[dynamic]/[name]",
+    "products": {
+      "https://alta.ge/noutbuqi/standarti-noutbuqi-leptopi-akhali-p52653": {"id": 52653, "name": "HP OmniBook 5 Flip x360 14'' 2K Touch DW4B7EA - Glacier Silver", "barCode": "180488", "price": 2599, "previousPrice": null, "storageQuantity": 7, "description": null, "brandName": "HP", "categoryName": "ნოუთბუქი", "parentCategoryName": "კომპიუტერული ტექნიკა და აქსესუარები", "imageUrl": "https://imgstore.alta.ge/images/70c69840-2cb3-4a4c-86d0-6b107948b9be_Thumb.png"},
+      "https://alta.ge/sareckhi-manqana/toshiba-tw-bn80c2uzmk-p52643": {"id": 52643, "name": "Toshiba TW-BN80C2UZ(MK)", "barCode": "177047", "price": 1249, "previousPrice": null, "storageQuantity": 67, "description": null, "brandName": "Toshiba", "categoryName": "სარეცხი მანქანა", "parentCategoryName": "მსხვილი საყოფაცხოვრებო ტექნიკა", "imageUrl": "https://imgstore.alta.ge/images/42d82f77-cf2f-4be5-a4d4-c5404644ac9d_Thumb.webp"},
+      "https://alta.ge/televizori/sony-bravia-7-ii-75-190-cm-k-75xr70m2-p52662": {"id": 52662, "name": "Sony BRAVIA 7 II 75\" (190 cm) K-75XR70M2", "barCode": "180364", "price": 7199, "previousPrice": 8999, "storageQuantity": 2, "description": null, "brandName": "Sony", "categoryName": "ტელევიზორი", "parentCategoryName": "ტელევიზორები და აუდიო სისტემები", "imageUrl": "https://imgstore.alta.ge/images/275ecb52-d36d-4a87-8359-d2cd2ad1d831_Thumb.webp"}
+    }
+  },
+  "elite": {
+    "sitemap_index": ["https://ee.ge/sitemap/products/headphones-c15.xml", "https://ee.ge/sitemap/category/headphones-c15.xml"],
+    "sitemap": "https://ee.ge/sitemap/products/headphones-c15.xml",
+    "page_type": "/[dynamic]/[name]",
+    "products": {
+      "https://ee.ge/kompiuterebi-da-geimingi/logitech-g435-lightspeed-white-l981-001074-p5038": {"id": 5038, "name": "Logitech G435 LightSpeed White L981-001074 ", "barCode": "I93948", "price": 319.99, "previousPrice": 399.99, "isInStock": true, "storageQuantity": 0, "description": "G435 LightSpeed White/L981-001074", "brandName": "LOGITECH", "categoryName": "გეიმინგ ყურსასმენი", "parentCategoryName": "კომპიუტერები და გეიმინგი", "imageUrl": "https://static.ee.ge/Elite/ca579bfc-c78a-42aa-a3a7-7e2374b4778f_Thumb.jpeg"},
+      "https://ee.ge/televizorebi-da-audio-motsyobilobebi/2e-ch11su-pc-headset-p2117": {"id": 2117, "name": "2E CH11SU PC Headset", "barCode": "I75797", "price": 24.99, "previousPrice": 49.99, "isInStock": false, "storageQuantity": 0, "description": "2E-CH11SU", "brandName": "2E", "categoryName": "Headphones", "parentCategoryName": "ტელევიზორები და აუდიო მოწყობილობები", "imageUrl": "https://static.ee.ge/Elite/a8e3c9d4-06d5-44fb-9b59-603b5c0e584d_Thumb.jpeg"},
+      "https://ee.ge/televizorebi-da-audio-motsyobilobebi/honor-x6-white-5503abbg-p6495": {"id": 6495, "name": "HONOR X6 White/5503ABBG", "barCode": "I96993", "price": 20, "previousPrice": 69.99, "isInStock": false, "storageQuantity": 0, "description": "X6 White/5503ABBG", "brandName": "HONOR", "categoryName": "Buds", "parentCategoryName": "ტელევიზორები და აუდიო მოწყობილობები", "imageUrl": "https://static.ee.ge/Elite/7eace700-efd0-4728-a71f-839029c2cb16_Thumb.png"}
+    }
+  }
+}
