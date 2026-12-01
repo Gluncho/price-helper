@@ -61,3 +61,5 @@ stores. So cross-store matching is the next big piece after data collection.
   (`deploy/setup.sh`, `deploy/first_run.sh`). Pushed to GitHub. Waiting for a server.
 - 2026-12-01: Verified on 10 real products (4 Zoommer, 3 Alta, 3 Elite) fetched through the
   owner's browser; saved as tests/fixtures/real_2026-12-01.json. Added `refresh --limit N`.
+- 2026-12-01: Repo stays private. Server setup uses a GitHub deploy key (read + write) for
+  cloning and for pushing health reports; see README.

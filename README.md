@@ -18,7 +18,7 @@ Runs the real script against the live stores for 10 products, at the same slow
 pace the server uses. Needs Python 3.11+ (python.org) and Git. In Windows Terminal:
 
 ```powershell
-git clone https://github.com/Gluncho/price-helper
+git clone https://github.com/Gluncho/price-helper   # sign in to GitHub when asked
 cd price-helper
 python -m pip install -r requirements.txt
 $env:PRICEWATCH_CONTACT = "you@yourmail.com"
@@ -30,20 +30,32 @@ python -m pricewatch search "iphone"
 
 ## Setup (once)
 
-1. Rent a server with **Ubuntu**. The provider gives you an IP address and a root password or SSH key.
+The repo stays private. The server gets its own key that GitHub lets read the
+code and push the daily health reports.
+
+1. Rent a server with **Ubuntu**. The provider gives you an IP address and a root password.
 2. On Windows, open **Terminal** and connect: `ssh root@<server-ip>`
-3. Paste this, with your email (stores see it, so they can contact you):
+3. Create the user and its key, then print the key:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Gluncho/price-helper/main/deploy/setup.sh | bash -s -- you@yourmail.com
+apt-get update -qq && apt-get install -y -qq git
+adduser --disabled-password --gecos "" pricewatch
+sudo -iu pricewatch ssh-keygen -t ed25519 -N "" -f /home/pricewatch/.ssh/id_ed25519
+cat /home/pricewatch/.ssh/id_ed25519.pub
+```
+
+4. Copy the line it prints (starts with `ssh-ed25519`). On GitHub open the repo >
+   **Settings > Deploy keys > Add deploy key**, paste it, tick **Allow write access**, save.
+5. Back on the server, download the code and run setup with the project email:
+
+```bash
+sudo -iu pricewatch bash -c 'ssh-keyscan -q github.com >> ~/.ssh/known_hosts && git clone -q git@github.com:Gluncho/price-helper.git'
+bash /home/pricewatch/price-helper/deploy/setup.sh your-project-email@example.com
 ```
 
 That installs everything, runs the tests, and starts the **first full pass**:
 one visit to every product, which takes most of a day because we go slowly on
 purpose. When it finishes, the twice-daily schedule switches on by itself.
-
-4. Follow the last instructions the script prints (adding a deploy key on
-   GitHub), so the server can publish health reports for the daily agent.
 
 ## Looking at the data
 

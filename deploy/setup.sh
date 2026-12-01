@@ -1,33 +1,32 @@
 #!/usr/bin/env bash
-# One-time server setup. Run on a fresh Ubuntu/Debian server as root:
+# One-time server setup, run as root AFTER the bootstrap steps in README.md
+# (which create the pricewatch user, its GitHub deploy key, and the clone).
 #
-#   curl -fsSL https://raw.githubusercontent.com/Gluncho/price-helper/main/deploy/setup.sh | bash -s -- you@yourmail.com
+#   bash /home/pricewatch/price-helper/deploy/setup.sh you@yourmail.com
 #
-# It creates a `pricewatch` user, installs the code, runs the tests, and starts
-# the first full pass in the background. Cron is installed automatically when
-# the first pass finishes.
+# Installs dependencies, runs the tests, and starts the first full pass in the
+# background. Cron is installed automatically when the first pass finishes.
 set -euo pipefail
 
 CONTACT="${1:-}"
 if [[ -z "$CONTACT" ]]; then
   echo "Usage: setup.sh <your-email>   (shown to the stores in our User-Agent)"; exit 1
 fi
-REPO="https://github.com/Gluncho/price-helper.git"
 HOME_DIR=/home/pricewatch
 APP=$HOME_DIR/price-helper
+
+if [[ ! -d $APP/.git ]]; then
+  echo "No checkout at $APP. Do the bootstrap steps in README.md first."; exit 1
+fi
 
 echo "==> Packages and timezone"
 apt-get update -qq
 apt-get install -y -qq git python3-venv sqlite3 >/dev/null
 timedatectl set-timezone Asia/Tbilisi || true
 
-echo "==> User"
-id pricewatch >/dev/null 2>&1 || adduser --disabled-password --gecos "" pricewatch
-
-echo "==> Code"
+echo "==> Python environment and tests"
 sudo -iu pricewatch bash <<EOF
 set -euo pipefail
-[[ -d $APP ]] || git clone -q $REPO $APP
 cd $APP
 git pull -q --ff-only
 python3 -m venv .venv
@@ -46,13 +45,5 @@ Done. The first pass is running. Check progress any time with:
   sudo -iu pricewatch bash -c 'cd $APP && .venv/bin/python -m pricewatch stats'
   sudo -iu pricewatch tail -f $APP/logs/first-run.log
 
-Cron starts automatically when the first pass finishes.
-
-Last step, for the daily health reports: the server needs permission to push
-to the repo's health-reports branch. Run:
-  sudo -iu pricewatch ssh-keygen -t ed25519 -N "" -f $HOME_DIR/.ssh/id_ed25519
-  sudo -iu pricewatch cat $HOME_DIR/.ssh/id_ed25519.pub
-and add that key on GitHub: repo Settings > Deploy keys > Add, tick "Allow write access".
-Then:
-  sudo -iu pricewatch git -C $APP remote set-url origin git@github.com:Gluncho/price-helper.git
+The twice-daily schedule switches on by itself when the first pass finishes.
 MSG
