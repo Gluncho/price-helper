@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-01T19:15:05+00:00",
+  "level": "critical",
+  "stores": [
+    {
+      "store": "zoommer",
+      "level": "critical",
+      "last_run": {
+        "id": 12,
+        "store_id": "zoommer",
+        "kind": "refresh",
+        "started_at": "2026-12-01T19:15:05+00:00",
+        "finished_at": "2026-12-01T19:15:05+00:00",
+        "attempted": 0,
+        "ok": 0,
+        "not_found": 0,
+        "parse_errors": 0,
+        "http_errors": 0,
+        "blocked": 0,
+        "discovered": 0,
+        "new_products": 0,
+        "stopped_reason": null
+      },
+      "issues": [
+        {
+          "level": "critical",
+          "code": "empty_run",
+          "message": "The last refresh attempted 0 products."
+        },
+        {
+          "level": "critical",
+          "code": "blocked",
+          "message": "The store refused our sitemap requests (blocked: 403 from https://zoommer.ge/sitemap_index.xml). Do not try to get around this; a human must decide."
+        }
+      ],
+      "error_samples": []
+    },
+    {
+      "store": "alta",
+      "level": "critical",
+      "last_run": {
+        "id": 10,
+        "store_id": "alta",
+        "kind": "refresh",
+        "started_at": "2026-12-01T19:15:05+00:00",
+        "finished_at": "2026-12-01T19:15:05+00:00",
+        "attempted": 0,
+        "ok": 0,
+        "not_found": 0,
+        "parse_errors": 0,
+        "http_errors": 0,
+        "blocked": 0,
+        "discovered": 0,
+        "new_products": 0,
+        "stopped_reason": null
+      },
+      "issues": [
+        {
+          "level": "critical",
+          "code": "empty_run",
+          "message": "The last refresh attempted 0 products."
+        },
+        {
+          "level": "critical",
+          "code": "blocked",
+          "message": "The store refused our sitemap requests (blocked: 403 from https://alta.ge/sitemap.xml). Do not try to get around this; a human must decide."
+        }
+      ],
+      "error_samples": []
+    },
+    {
+      "store": "elite",
+      "level": "critical",
+      "last_run": {
+        "id": 11,
+        "store_id": "elite",
+        "kind": "refresh",
+        "started_at": "2026-12-01T19:15:05+00:00",
+        "finished_at": "2026-12-01T19:15:05+00:00",
+        "attempted": 0,
+        "ok": 0,
+        "not_found": 0,
+        "parse_errors": 0,
+        "http_errors": 0,
+        "blocked": 0,
+        "discovered": 0,
+        "new_products": 0,
+        "stopped_reason": null
+      },
+      "issues": [
+        {
+          "level": "critical",
+          "code": "empty_run",
+          "message": "The last refresh attempted 0 products."
+        },
+        {
+          "level": "critical",
+          "code": "blocked",
+          "message": "The store refused our sitemap requests (blocked: 403 from https://ee.ge/sitemap.xml). Do not try to get around this; a human must decide."
+        }
+      ],
+      "error_samples": []
+    }
+  ],
+  "totals": {
+    "products": 0,
+    "active_products": 0,
+    "observations": 0,
+    "days_of_history": 0
+  }
+}
