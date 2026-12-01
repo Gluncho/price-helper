@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+backups/
+logs/
+reports/
+.reports-worktree/
+.last_run_commit
+.env
