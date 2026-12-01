@@ -40,7 +40,8 @@ code and push the daily health reports.
 ```bash
 apt-get update -qq && apt-get install -y -qq git
 adduser --disabled-password --gecos "" pricewatch
-sudo -iu pricewatch ssh-keygen -t ed25519 -N "" -f /home/pricewatch/.ssh/id_ed25519
+sudo -u pricewatch mkdir -p -m 700 /home/pricewatch/.ssh
+sudo -u pricewatch ssh-keygen -t ed25519 -N '' -f /home/pricewatch/.ssh/id_ed25519
 cat /home/pricewatch/.ssh/id_ed25519.pub
 ```
 
