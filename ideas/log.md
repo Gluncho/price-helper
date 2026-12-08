@@ -1,8 +1,12 @@
 # Idea log
 
-Every idea ever suggested, newest at the bottom. One block per idea. Status is set by the owner
-(`new`, `liked`, `rejected`, `building`). The daily agent only adds new blocks; it never edits old ones
-except to fix its own typos.
+Every idea ever suggested, newest at the bottom.
+
+**How to rate (owner):** under any idea, replace the `_` in the "You:" line with your scores, and add a
+note if you want. Example: `You: creativity 7, idea 4. Note: fun but nobody would pay`. Edit this file on
+GitHub (pencil icon), even from your phone. The next morning's run learns from it.
+
+The daily run only adds new ideas and updates `taste.md`; it never changes your ratings.
 
 ## Already explored before the daily runs started (do not repeat)
 
