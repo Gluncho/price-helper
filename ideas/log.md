@@ -31,3 +31,59 @@ The daily run only adds new ideas and updates `taste.md`; it never changes your 
 - Daily games, already proposed: "Ballpark" (estimate numbers from Wikidata), "Spectrum" (guess the crowd's average), "Ladder" (rank items by a hidden metric), "Within" (guess the price of a real item).
 
 ## Daily runs
+
+### 2026-12-08 evening
+
+No ratings yet, so this batch leans on what we already know he likes (Krillion: daily, social, comparable with friends) plus one proven paid-content model and one mobile app.
+
+#### 1. Yesterday: guess what the world read on Wikipedia yesterday
+- **Pitch:** Every morning, type as many of yesterday's 50 most-read Wikipedia articles as you can in 3 minutes; deeper ranks score more, and every reveal tells you why it spiked.
+- **Type:** daily game (web, with an unlimited "past days" mode)
+- **Why it's interesting:** Krillion's "type answers, deep hits score more" loop is the hit format of the moment: about 6 million daily players per its creator ([Euronews, 5 Dec 2026](https://www.euronews.com/2026/12/05/krillion-whos-playing-the-online-trivia-game-thats-blowing-up-the-internet)), and themed copies keep launching weekly (Fortnite Krillion, GodPath, Unkrillion, Quizzara: [allthedles new games](https://allthedles.com/new/)). Wikipedia-based dailies already have fans ([Catfishing](https://catfishing.net/info), [Redactle](https://redactle.anybrowser.org/how_to/)), but none uses *yesterday's real attention* as the answer list. That makes it a news quiz that writes itself every day.
+- **Angle:** The puzzle is generated, not written: the official Wikimedia Analytics API publishes the top 1,000 articles per day per language ([docs](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/getting-started.html)). Zero content cost, always topical, and it works in any language edition (English first, then Russian, German, Spanish, Georgian…). After the round, a one-line "why it spiked" per article (AI summary of the article's recent edits/news) turns it into a 3-minute news digest.
+- **First 100 users:** Post to r/WebGames, r/wikipedia, r/dailygames and the "dles" lists ([allthedles](https://allthedles.com/new/), [todaysdailies](https://todaysdailies.com/new-daily-games)); a shareable emoji result ("🟩 hit #3, #17, #44 · 2,140 m deep"); friend-group leaderboards like Krillion.
+- **Money:** Ads on the results page, then a $2.99/month or $19/year supporter plan via Paddle/Lemon Squeezy: archive of past days, other languages, private friend leagues. Honest note: daily web games mostly earn little from ads; money comes only at scale or from the subscription.
+- **Build:** MVP = nightly job pulling the top list, a filter (Main Page, Special: pages, bot-inflated and adult articles), alias matching ("Trump" → "Donald Trump"), timer, share card, streaks. ~1–2 weeks. Cost ~$10–30/month (static site + small DB + LLM summaries).
+- **Biggest risk:** The raw top list is noisy (bot spikes, adult pages, obscure sports stats) and some days are dull; curation quality decides whether it feels fun or random, and Krillion fans may see it as another copy.
+- **Claude:** creativity 7/10 (familiar mechanic, genuinely new daily data source), idea 7/10 (free, endless, topical content; monetization is the weak spot as for every daily game).
+- **You:** creativity _/10, idea _/10. Note: _
+- **Status:** new
+
+#### 2. Niche certification prep: one exam, done better than anyone
+- **Pitch:** A focused study site for one niche professional exam that has no good modern prep, sold as a one-time pass-or-refund package.
+- **Type:** website
+- **Why it's interesting:** Tree Nerd Academy, a solo founder in Sweden, sells ISA Certified Arborist exam prep (videos, AI tutor, flashcards, pass-or-money-back) at $60–$229 one-time. Founded Dec 2025: $298k all-time, **$38.8k in the last 30 days**, Stripe-verified ([TrustMRR](https://trustmrr.com/startup/tree-nerd-academy); it was TrustMRR's fastest grower of the month: [newsletter](https://trustmrr.com/newsletter/this-app-for-arborists-grew-500k-in-a-month)). Niche exams have desperate, paying users, small Udemy-level competition, and buyers who pay once without a sales call.
+- **Angle:** Pick exams the big prep companies ignore (trade, outdoor, technical licences with a few thousand candidates a year) and build the best product for each: adaptive question bank, explanations tied to the official reference manual's chapters, a "readiness score", spaced repetition. Repeat for a second and third exam once the first works. Candidates to check for search volume and weak competition: ISA Tree Risk Assessment (TRAQ), Certified Pool Operator, home-inspector (NHIE), AWS Certified Welding Inspector, state pesticide-applicator core exams.
+- **First 100 users:** The niche's subreddits, Facebook groups and forums; free 50-question practice test as an SEO page; short YouTube/TikTok "can you pass this question?" clips (Tree Nerd's founder runs his own X/podcast presence).
+- **Money:** One-time $79–$199 via Lemon Squeezy/Paddle (both work from Georgia), optional "pass guarantee" tier.
+- **Build:** Platform ~2 weeks; content for one exam ~2–4 weeks (AI-drafted questions checked against the official study guide). Cost ~$20–50/month.
+- **Biggest risk:** Content accuracy and credibility: wrong answers kill a prep product, you are not a domain expert, and you must write original questions (never copy real exam items). Also SEO/community trust takes a few months.
+- **Claude:** creativity 4/10 (a proven, unglamorous model), idea 7/10 (clear willingness to pay, verified recent revenue, one-time sales with no calls).
+- **You:** creativity _/10, idea _/10. Note: _
+- **Status:** new
+
+#### 3. Grandma's Tongue: learn your family's language in your family's voice
+- **Pitch:** A heritage-language app where a grandparent records short phrases and stories on their phone, and AI turns them into daily lessons, flashcards and listening drills for the grandkids abroad.
+- **Type:** mobile app (iOS first)
+- **Why it's interesting:** Heritage learners are a proven paying niche: Tahanan, a Tagalog app for Filipino-heritage learners, shows $516k total revenue on [TrustMRR](https://trustmrr.com/startup/tahanan-tagalogapp-com) and reached $18.8k in 30 days with fast growth ([TrustMRR newsletter](https://trustmrr.com/newsletter/this-app-for-arborists-grew-500k-in-a-month)). Many diaspora languages have no Duolingo course at all (Persian has several "add Persian to Duolingo" petitions: [change.org](https://www.change.org/p/add-persian-farsi-to-duolingo-d1538f88-bff7-4db4-8637-ed574f137b85), [Clozemaster](https://www.clozemaster.com/blog/persian-farsi-duolingo/)), and dialects are never covered.
+- **Angle:** Every other app teaches the textbook version of one language. This one teaches *your family's* version (Gurian Georgian, Shirazi Persian, Ilocano, Sicilian…), in a voice you love, and works for any language a transcription model can handle. The grandparent side is a one-button "record today's phrase" screen; the learner side is a daily 5-minute lesson with streaks. The emotional hook ("hear Nana say it") is what makes people pay and share.
+- **First 100 users:** Diaspora communities (Georgian, Armenian, Iranian, Filipino, Indian Facebook groups and subreddits); short TikToks of grandparents teaching a word; one free family, paid for extra learners/features. The grandparent invites the family: built-in loop.
+- **Money:** App Store subscription (~$7.99/month or $49/year per family); App Store pays out to Georgia.
+- **Build:** MVP = recording app for the elder, AI transcription + translation + lesson builder, spaced-repetition player. ~4–6 weeks. Cost ~$50–150/month (speech-to-text and LLM calls scale with use).
+- **Biggest risk:** Transcription and translation for small languages and dialects can be poor, and lessons depend on the elder keeping at it; if families stop recording after two weeks, the app runs out of content.
+- **Claude:** creativity 8/10 (no one teaches a family's own dialect in a relative's voice), idea 6/10 (strong emotion and proven niche, but content supply and retention are unproven).
+- **You:** creativity _/10, idea _/10. Note: _
+- **Status:** new
+
+#### 4. Krillion Maker: a daily rare-answer game for any community
+- **Pitch:** Any streamer, subreddit, Discord or fandom gets its own daily "rare answers score more" game on its own link in five minutes; their community plays, they get a leaderboard.
+- **Type:** website (playful / social)
+- **Why it's interesting:** Krillion is the biggest daily game of the moment (~6M daily players: [Euronews](https://www.euronews.com/2026/12/05/krillion-whos-playing-the-online-trivia-game-thats-blowing-up-the-internet)), and communities are already hand-building themed copies within weeks: Fortnite Krillion, Minecraft's [Mineillion](https://www.craftmc.net/games/mineillion), Bible trivia GodPath, celebrity-scandal Hell of Fame ([allthedles](https://allthedles.com/new/)). Demand for "our own version" is visible; nobody offers a builder (searching turns up only Discord quiz bots).
+- **Angle:** Rarity comes from the crowd, not a fixed list: each prompt's valid answers are AI-drafted and approved by the creator, and scores come from how few players in *that* community gave the same answer (Pointless-style). Creators can let AI suggest a week of prompts from their topic; players see "only 2% of r/formula1 said that".
+- **First 100 users:** DM moderators of mid-sized fandom subreddits and Discords and small streamers; every game page carries "make your own" (each creator brings their audience).
+- **Money:** Free for small communities; $9–19/month for custom branding, scheduled weeks of prompts, embeds and stats, via Paddle/Lemon Squeezy.
+- **Build:** MVP = prompt editor with AI answer suggestions, public play page, rarity scoring, share card, leaderboard. ~2–3 weeks. Cost ~$20–60/month.
+- **Biggest risk:** Creators may play for a week and stop posting prompts, and Krillion itself could add custom games; also the "Krillion" name can't be used, so it needs its own brand.
+- **Claude:** creativity 6/10 (turns a hit format into a tool for communities), idea 6/10 (clear signal people want themed versions, unclear how many creators will pay).
+- **You:** creativity _/10, idea _/10. Note: _
+- **Status:** new
