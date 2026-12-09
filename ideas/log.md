@@ -87,3 +87,46 @@ No ratings yet, so this batch leans on what we already know he likes (Krillion: 
 - **Claude:** creativity 6/10 (turns a hit format into a tool for communities), idea 6/10 (clear signal people want themed versions, unclear how many creators will pay).
 - **You:** creativity _/10, idea _/10. Note: _
 - **Status:** new
+
+### 2026-12-09 morning
+
+Still no ratings, so no new taste lessons. Last run leaned on Krillion and TrustMRR; this one looked elsewhere: young apps climbing the US top-grossing chart, the new iPhone Duo foldable, and daily-game mechanics nobody has turned into a habit yet. Only three ideas passed this time.
+
+#### 1. Earshot: guess where on Earth you are, by sound alone
+- **Pitch:** Every day, five real field recordings (a Tbilisi bazaar, a Tokyo train platform, an Amazon dawn chorus); listen, drop a pin on the map, closer scores more.
+- **Type:** daily game (web, with an unlimited mode)
+- **Why it's interesting:** Pin-drop geo dailies are a proven habit (GeoGuessr-style dailies keep launching: [PlayPinDrop](https://playpindrop.app/about), [The Pudding's "Where"](https://pudding.cool/games/where), campus copies like [Guess Cornell](https://www.cornellsun.com/article/2026/12/cornellian-sibling-duo-create-new-daily-puzzle-game-guess-cornell), "played thousands of times" within weeks). Sound-only geo-guessing exists only as one-offs: a 2026 hackathon project with AI-generated audio ([EchoGuessr](https://devpost.com/software/echoguessr)), a research demo ([audio geolocation game](https://risingzhang-audiogeoloc.hf.space)), an old [National Geographic sound quiz](https://www.nationalgeographic.com/science/article/160323-global-sound-quiz). Nobody runs it as a polished daily with streaks and sharing.
+- **Angle:** Real recordings, not AI. Clues unlock in layers (ambience first, then a snippet of local speech or a street vendor, then a bird) and each unlock costs points, so good ears win. After each round: a photo of the spot and one line on what you heard ("that's the Georgian *marshrutka* door"). Works great on a phone with headphones on a commute, unlike photo-based geo games.
+- **First 100 users:** r/geoguessr, r/WebGames, r/fieldrecording, the dles lists ([allthedles](https://allthedles.com/new/), [todaysdailies](https://todaysdailies.com/new-daily-games)); shareable emoji result with total distance; short TikToks "where is this? 🎧".
+- **Money:** Ads on results, then $2.99/month or $19/year (Paddle/Lemon Squeezy): archive, themed packs (cities, nature, train stations), private friend leagues. Same honest caveat as every daily game: money only comes at scale.
+- **Build:** MVP = curated library of ~500 clips, daily picker, map + scoring, layered clue unlocks, share card, streaks. ~2 weeks plus curation. Audio source: CC0 / CC-BY geotagged recordings from Freesound and Wikimedia Commons, downloaded and self-hosted with attribution (Freesound's *API* is non-commercial only, [terms](https://freesound.org/docs/api/terms_of_use.html), so either license it or self-host the openly licensed files), plus player-submitted recordings later. Cost ~$10–30/month (static hosting + CDN for audio).
+- **Biggest risk:** Sound is much harder than photos; if most rounds feel like random guessing it won't stick. Difficulty curation (clear, characteristic clips) decides it, and the library needs steady new clips.
+- **Claude:** creativity 8/10 (a familiar habit loop on a sense no daily game uses), idea 6/10 (fun and shareable, but unproven difficulty and the usual weak daily-game monetization).
+- **You:** creativity _/10, idea _/10. Note: _
+- **Status:** new
+
+#### 2. Tent Party: face-to-face party games for the iPhone Duo
+- **Pitch:** Stand the foldable iPhone up like a tent between two or four friends; each side sees its own screen, so you can play hidden-information games (Battleship, Guess Who, Codenames-style clue giving, bluffing games) on one phone.
+- **Type:** mobile app (iOS, iPhone Duo)
+- **Why it's interesting:** The iPhone Duo is a brand-new canvas ($2,000 device, supply-limited with [shortages "with no end date"](https://macrumors.com/2026/11/02/iphone-duo-shortages-no-end), reports of up to [~6M sold](https://techstory.in/apple-may-have-just-sold-6-million-iphone-duos/), unconfirmed). Fold-native apps are getting press for free ([TechCrunch](https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/), [Axios](https://axios.com/2026/10/05/apple-iphone-duo-foldable-walkman-app)), and the first one-off hidden-info games are appearing ([Battlefleet Duo](https://www.ithinkdiff.com/battlefleet-duo-iphone-duo-naval-board-game/): free with 2 battles/day, one-time unlock; Twofold for tabletop pieces). Owners of a $2,000 phone want to show it off and pay for apps. Most games are still single ideas, not a party pack.
+- **Angle:** One app, a growing pack of short party games designed only for tent mode (each player's half is private), plus a "pass the fold" mode. It's the thing a Duo owner opens at dinner to show friends what the fold does, which is also how it spreads.
+- **First 100 users:** Apple's own Duo app collections and press roundups (they are hungry for examples), r/iphone and Duo-owner communities, short videos of two people playing across a folded phone. Pitch to App Store editorial early.
+- **Money:** App Store: free with 2 games, $4.99–$9.99 one-time unlock or new-game packs; App Store pays out to Georgia.
+- **Build:** MVP = 3 games (Battleship, Guess Who-style, word clue game), SwiftUI with Duo posture APIs. ~3–4 weeks. You'd need access to a Duo for testing (or the simulator at first). Cost ~$10/month.
+- **Biggest risk:** Small, uncertain install base and a short novelty window: Apple or big studios could fill the niche, and the market caps out low if the Duo stays a niche luxury device. Testing without owning a $2,000 phone is hard.
+- **Claude:** creativity 7/10 (games that only make sense on a new form factor), idea 5/10 (real early-mover chance and paying owners, but a small, risky market).
+- **You:** creativity _/10, idea _/10. Note: _
+- **Status:** new
+
+#### 3. Honest settlement finder: class-action payouts without the billing traps
+- **Pitch:** An app and website that tells US consumers which class-action settlements they qualify for (from brands they've bought), reminds them before deadlines and walks them to the official claim form, with fair, transparent pricing.
+- **Type:** mobile app (iOS) + website
+- **Why it's interesting:** "Class action settlement finders" are one of the fastest-growing young app concepts on the US top-grossing chart in Nov 2026 (Settlemate, ClaimHunt, Collect: [Fledly](https://fledly.app/blog/young-apps-us-top-grossing-november-2026/)). ClaimHunt launched Nov 2025 and has 100k+ downloads at $13.99/month or $39.99/year ([LegalHelp](https://legalhelp.us/claimhunt-class-action-app-costs-data-and-competitors/)). The leaders are weak: Settlemate reviews complain of surprise annual charges, refused refunds, dead or expired claim links and stale settlements ([reviews](https://justuseapp.com/en/app/6737785495/settlemate-class-actions/reviews)), and it also takes a cut of payouts.
+- **Angle:** Be the trustworthy one: free list and deadline alerts, every settlement checked daily for "still open", clear "needs proof of purchase / no proof needed" labels, estimated payout, and a one-time or cheap yearly plan for personalised matching (you tick brands, services and devices you've had; it alerts when a new settlement fits). The website has one plain page per settlement, which ranks for the "<brand> settlement claim" searches that spike every week.
+- **First 100 users:** SEO pages for new settlements (high-intent searches), r/personalfinance and r/beermoney style threads, TikToks "you may be owed money from X".
+- **Money:** App Store subscription ~$19.99/year or $29.99 lifetime; web via Paddle/Lemon Squeezy. No payout cut.
+- **Build:** MVP = settlement database curated from official claim-administrator sites and court notices (public pages; AI extracts eligibility, deadline, proof rules; a human-checked weekly batch), brand-picker onboarding, matching and push reminders, SEO site. ~3–4 weeks. Cost ~$20–60/month. Curation takes maybe 2–3 hours a week.
+- **Biggest risk:** Crowded and US-only, with a free competitor backed by a fintech (Catch by Kikoff); winning depends on SEO and trust, and settlement data needs constant upkeep. Ads in this category are expensive.
+- **Claude:** creativity 3/10 (a straight "better version" of a hot category), idea 7/10 (proven willingness to pay, visibly weak incumbents, no sales calls).
+- **You:** creativity _/10, idea _/10. Note: _
+- **Status:** new
