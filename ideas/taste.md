@@ -3,6 +3,15 @@
 Updated by the daily run from the owner's scores in `log.md`. Newest lessons at the top.
 Base everything here on actual ratings and notes, not guesses.
 
+## 2026-12-10 evening (no new ratings; calibration check on the 10 rated ideas)
+
+- **Claude under-rates idea quality of novel daily games** by 1–2 points: Earshot (Claude 6, owner 8),
+  Humanest (6 vs 7), Burner (7 vs 7). Don't mark a fresh daily game down just because "daily games monetize badly".
+- **Claude over-rates "better version of a proven service"** by 4–5 points: settlement finder (Claude 7, owner 2),
+  Tent Party (5 vs 3), Yesterday (creativity 7 vs 3). Proven revenue alone doesn't make him like it; the mechanic must be new.
+- Exception: proven *one-time* money with a clear buyer (cert prep: Claude 7, owner 8) still lands. So: playful +
+  reasoning ideas first, at most one plain money idea per batch, and only when the revenue evidence is strong.
+
 ## 2026-12-10, from the owner directly (first batch of ratings, 10 ideas)
 
 - **Format matters more than data source.** "Yesterday" (Wikipedia) got creativity 3 not because of the data but
