@@ -46,7 +46,7 @@ No ratings yet, so this batch leans on what we already know he likes (Krillion: 
 - **Build:** MVP = nightly job pulling the top list, a filter (Main Page, Special: pages, bot-inflated and adult articles), alias matching ("Trump" → "Donald Trump"), timer, share card, streaks. ~1–2 weeks. Cost ~$10–30/month (static site + small DB + LLM summaries).
 - **Biggest risk:** The raw top list is noisy (bot spikes, adult pages, obscure sports stats) and some days are dull; curation quality decides whether it feels fun or random, and Krillion fans may see it as another copy.
 - **Claude:** creativity 7/10 (familiar mechanic, genuinely new daily data source), idea 7/10 (free, endless, topical content; monetization is the weak spot as for every daily game).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 3/10, idea 5/10. Note: _
 - **Status:** new
 
 #### 2. Niche certification prep: one exam, done better than anyone
@@ -59,7 +59,7 @@ No ratings yet, so this batch leans on what we already know he likes (Krillion: 
 - **Build:** Platform ~2 weeks; content for one exam ~2–4 weeks (AI-drafted questions checked against the official study guide). Cost ~$20–50/month.
 - **Biggest risk:** Content accuracy and credibility: wrong answers kill a prep product, you are not a domain expert, and you must write original questions (never copy real exam items). Also SEO/community trust takes a few months.
 - **Claude:** creativity 4/10 (a proven, unglamorous model), idea 7/10 (clear willingness to pay, verified recent revenue, one-time sales with no calls).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 3/10, idea 8/10. Note: _
 - **Status:** new
 
 #### 3. Grandma's Tongue: learn your family's language in your family's voice
@@ -72,7 +72,7 @@ No ratings yet, so this batch leans on what we already know he likes (Krillion: 
 - **Build:** MVP = recording app for the elder, AI transcription + translation + lesson builder, spaced-repetition player. ~4–6 weeks. Cost ~$50–150/month (speech-to-text and LLM calls scale with use).
 - **Biggest risk:** Transcription and translation for small languages and dialects can be poor, and lessons depend on the elder keeping at it; if families stop recording after two weeks, the app runs out of content.
 - **Claude:** creativity 8/10 (no one teaches a family's own dialect in a relative's voice), idea 6/10 (strong emotion and proven niche, but content supply and retention are unproven).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 8/10, idea 6/10. Note: _
 - **Status:** new
 
 #### 4. Krillion Maker: a daily rare-answer game for any community
@@ -85,7 +85,7 @@ No ratings yet, so this batch leans on what we already know he likes (Krillion: 
 - **Build:** MVP = prompt editor with AI answer suggestions, public play page, rarity scoring, share card, leaderboard. ~2–3 weeks. Cost ~$20–60/month.
 - **Biggest risk:** Creators may play for a week and stop posting prompts, and Krillion itself could add custom games; also the "Krillion" name can't be used, so it needs its own brand.
 - **Claude:** creativity 6/10 (turns a hit format into a tool for communities), idea 6/10 (clear signal people want themed versions, unclear how many creators will pay).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 5/10, idea 7/10. Note: _
 - **Status:** new
 
 ### 2026-12-09 morning
@@ -102,7 +102,7 @@ Still no ratings, so no new taste lessons. Last run leaned on Krillion and Trust
 - **Build:** MVP = curated library of ~500 clips, daily picker, map + scoring, layered clue unlocks, share card, streaks. ~2 weeks plus curation. Audio source: CC0 / CC-BY geotagged recordings from Freesound and Wikimedia Commons, downloaded and self-hosted with attribution (Freesound's *API* is non-commercial only, [terms](https://freesound.org/docs/api/terms_of_use.html), so either license it or self-host the openly licensed files), plus player-submitted recordings later. Cost ~$10–30/month (static hosting + CDN for audio).
 - **Biggest risk:** Sound is much harder than photos; if most rounds feel like random guessing it won't stick. Difficulty curation (clear, characteristic clips) decides it, and the library needs steady new clips.
 - **Claude:** creativity 8/10 (a familiar habit loop on a sense no daily game uses), idea 6/10 (fun and shareable, but unproven difficulty and the usual weak daily-game monetization).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 9/10, idea 8/10. Note: _
 - **Status:** new
 
 #### 2. Tent Party: face-to-face party games for the iPhone Duo
@@ -115,7 +115,7 @@ Still no ratings, so no new taste lessons. Last run leaned on Krillion and Trust
 - **Build:** MVP = 3 games (Battleship, Guess Who-style, word clue game), SwiftUI with Duo posture APIs. ~3–4 weeks. You'd need access to a Duo for testing (or the simulator at first). Cost ~$10/month.
 - **Biggest risk:** Small, uncertain install base and a short novelty window: Apple or big studios could fill the niche, and the market caps out low if the Duo stays a niche luxury device. Testing without owning a $2,000 phone is hard.
 - **Claude:** creativity 7/10 (games that only make sense on a new form factor), idea 5/10 (real early-mover chance and paying owners, but a small, risky market).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 3/10, idea 3/10. Note: _
 - **Status:** new
 
 #### 3. Honest settlement finder: class-action payouts without the billing traps
@@ -128,7 +128,7 @@ Still no ratings, so no new taste lessons. Last run leaned on Krillion and Trust
 - **Build:** MVP = settlement database curated from official claim-administrator sites and court notices (public pages; AI extracts eligibility, deadline, proof rules; a human-checked weekly batch), brand-picker onboarding, matching and push reminders, SEO site. ~3–4 weeks. Cost ~$20–60/month. Curation takes maybe 2–3 hours a week.
 - **Biggest risk:** Crowded and US-only, with a free competitor backed by a fintech (Catch by Kikoff); winning depends on SEO and trust, and settlement data needs constant upkeep. Ads in this category are expensive.
 - **Claude:** creativity 3/10 (a straight "better version" of a hot category), idea 7/10 (proven willingness to pay, visibly weak incumbents, no sales calls).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 2/10, idea 2/10. Note: _
 - **Status:** new
 
 ### 2026-12-09 evening
@@ -145,7 +145,7 @@ Still no ratings, so no new taste lessons. This run looked somewhere new: the US
 - **Build:** MVP = fake-phone UI (Messages, Photos with AI-made images or captions, Notes, Calendar, Maps timeline, Bank), case schema, generator + solver check, daily scheduler, scoring, share card, streaks. ~3 weeks. Cost ~$20–60/month (static hosting, small DB, LLM + image generation for a week of cases at a time).
 - **Biggest risk:** Case quality. A generated mystery that is unfair, obvious or contradictory kills the daily habit, so the solver check and your review step decide everything, and that review is ongoing manual work (maybe 1 hour a week). Phone-detective apps also lean on long stories; a 10-minute daily version has to stay rich without becoming a chore.
 - **Claude:** creativity 7/10 (a proven mobile format turned into a shared daily ritual with provable answers), idea 7/10 (format with paying users and a daily-habit loop like Clues by Sam; content generation is the hard, defensible part).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 7/10, idea 7/10. Note: _
 - **Status:** new
 
 ### 2026-12-10 morning
@@ -162,5 +162,5 @@ Still no ratings, so no new taste lessons. This run looked somewhere new: the la
 - **Build:** MVP = daily prompt scheduler, 90-second answer box, moderation (LLM or moderation-API filter before anything is shown), decoy generation with 2–3 models, judging rounds of 5 lineups, scoring, streaks, share card. Seed the first days with answers from friends. ~2 weeks. Cost ~$20–50/month (static hosting, small DB, LLM calls for decoys and moderation).
 - **Biggest risk:** It is user-generated text, so moderation decides whether it feels safe (one offensive answer in a lineup ruins it). Second: if the decoys are too easy or too hard, the game is dull, and tuning them is ongoing work. And it needs enough daily players for fresh human answers; with very few players the same people judge each other.
 - **Claude:** creativity 8/10 (a proven viral theme turned into a daily habit where humans, not models, are the content), idea 6/10 (strong talk-value and shareability, but user-generated content needs moderation and money is the usual weak spot for daily games).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity 9/10, idea 7/10. Note: not sure how youre gonna moderate answers. someone can just enter random words idk how to deal with that
 - **Status:** new
