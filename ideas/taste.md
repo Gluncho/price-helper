@@ -18,7 +18,7 @@ Base everything here on actual ratings and notes, not guesses.
 - **Proven money still counts in idea quality:** niche certification prep was creativity 3 but idea 8.
 - **He thinks about practical problems:** on Humanest he asked how to stop junk answers. Address moderation,
   cheating and content supply up front in every idea.
-- **Batch size:** recent runs sent only 1 idea. He wants 3–5 per batch; only drop ideas that are truly weak.
+- **Batch size:** recent runs sent only 1 idea. Not yet decided by the owner whether to aim for more; for now keep the README rule (4–5, never pad).
 
 ## So far (before any ratings)
 
