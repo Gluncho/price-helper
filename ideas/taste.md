@@ -3,6 +3,23 @@
 Updated by the daily run from the owner's scores in `log.md`. Newest lessons at the top.
 Base everything here on actual ratings and notes, not guesses.
 
+## 2026-12-10, from the owner directly (first batch of ratings, 10 ideas)
+
+- **Format matters more than data source.** "Yesterday" (Wikipedia) got creativity 3 not because of the data but
+  because of the mechanic: "name as many as possible in 30 seconds / guess the top 50" bored him. He'd have liked
+  *something clever about today's page*. Lesson: a fresh data source with a stale speed-list mechanic scores low.
+- **He loves questions you can work out by thinking, not just recall.** His own idea (scored 10 creativity by him):
+  a daily game in the style of the TV quiz "What? Where? When?" (რა? სად? როდის? / Что? Где? Когда?), where
+  questions are logic chains you can deduce. Steer toward reasoning, "aha" moments, cleverness.
+- **Highest-rated:** Earshot 9/8 (a sense no daily game uses), Humanest 9/7, Grandma's Tongue 8/6, Burner 7/7.
+  Novel mechanic + daily ritual + social comparison wins.
+- **Lowest-rated:** class-action settlement finder 2/2, iPhone Duo party games 3/3. "Better version of a
+  boring service" and niche-hardware bets don't interest him.
+- **Proven money still counts in idea quality:** niche certification prep was creativity 3 but idea 8.
+- **He thinks about practical problems:** on Humanest he asked how to stop junk answers. Address moderation,
+  cheating and content supply up front in every idea.
+- **Batch size:** recent runs sent only 1 idea. He wants 3–5 per batch; only drop ideas that are truly weak.
+
 ## So far (before any ratings)
 
 - Liked Krillion: daily, quick, rewarding, tests general knowledge, compare with friends, unlimited mode.

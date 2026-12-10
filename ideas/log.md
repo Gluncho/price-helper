@@ -164,3 +164,21 @@ Still no ratings, so no new taste lessons. This run looked somewhere new: the la
 - **Claude:** creativity 8/10 (a proven viral theme turned into a daily habit where humans, not models, are the content), idea 6/10 (strong talk-value and shareability, but user-generated content needs moderation and money is the usual weak spot for daily games).
 - **You:** creativity 9/10, idea 7/10. Note: not sure how youre gonna moderate answers. someone can just enter random words idk how to deal with that
 - **Status:** new
+
+### 2026-12-10 owner's own idea
+
+#### Smart questions: a daily "What? Where? When?"-style game
+- **Pitch:** one (or a few) daily question(s) in the style of the TV quiz "What? Where? When?" (რა? სად? როდის? /
+  Что? Где? Когда?): questions you can't just look up or remember, but can work out by reasoning from clues
+  in the question itself. Same question for everyone, timer, streaks, spoiler-free share, compare with friends,
+  unlimited/archive mode.
+- **What exists (checked 2026-12-10):** Russian-language question-bank apps (the licensed "Что? Где? Когда? online",
+  reviews say it often doesn't launch and looks abandoned; "Знаток ЧГК" with ~250,000 questions from db.chgk.info).
+  These are archives to grind, not a shared daily ritual. In English: daily trivia (The Daily Question, Rabbithole
+  chain trivia), riddle apps (Noggin, Riddle of the Day). No clear daily, shareable, ChGK-style deduction game found.
+- **Watch out:** the show's name is a trademark, and questions in existing databases are written by named authors,
+  so we must not copy them; write our own. Writing good deducible questions is the hard part (and the moat).
+  Strong local angle: big ChGK culture in Georgia and the post-Soviet world; launch in English + Georgian + Russian.
+- Claude: creativity 7/10 (the format is famous, but as a global daily shareable game it seems to be missing), idea 8/10 (proven love for this question style; quality of questions is the whole game).
+- You: creativity 10/10, idea _/10. Note: my own idea
+- Status: liked
