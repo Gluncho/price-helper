@@ -240,7 +240,7 @@ Learned from the 3 new ratings: Last Mind Standing (9 for idea, his highest) sho
 - **Build:** MVP = rule language + evaluator, rule generator, difficulty solver (search over possible rules), drag-the-shapes test board, exam, share card, streaks. ~2 weeks. Cost ~$10–20/month.
 - **Biggest risk:** Tuning. A rule that is "fair" to the solver can still feel random to people ("I'd never have thought of that"), so the rule blocks must stay natural; and Guess the Rule's tiny following shows the mechanic alone doesn't spread: the daily share and crowd chart must carry it.
 - **Claude:** creativity 7/10 (Zendo is old; a shared daily with solver-rated rules, crowd-balanced player rules and a confirmation-bias reveal is new), idea 8/10 (deep reasoning fun, endless content with zero writing and nothing to moderate).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity _/10, idea _/10. Note: Dont like these
 - **Status:** new
 
 #### 2. The Big Grid: one giant picture puzzle a week, solved by the whole internet
@@ -253,7 +253,7 @@ Learned from the 3 new ratings: Last Mind Standing (9 for idea, his highest) sho
 - **Build:** MVP = one real-time server holding the board as a bitset (as One Million Checkboxes did), puzzle generator + uniqueness checker, move validator, zoomable canvas, accounts, leaderboards. ~2–3 weeks. Cost ~$20–60/month, more during spikes.
 - **Biggest risk:** Shared boards spike and die; a weekly reset may not be enough to bring people back. Late in the week the board can turn into clicking leftover obvious cells. Real-time load during a viral spike can hit the budget.
 - **Claude:** creativity 7/10 (the viral shared-board format plus "only proven moves score" is new), idea 6/10 (strong viral evidence and nothing to moderate, but weak money).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity _/10, idea _/10. Note: Dont like these
 - **Status:** new
 
 #### 3. Hometown Life: the "Lagos Life" engine for other cities
@@ -266,5 +266,5 @@ Learned from the 3 new ratings: Last Mind Standing (9 for idea, his highest) sho
 - **Build:** Engine ~4–6 weeks (real-time shared world, map, economy, accounts), then ~1–2 weeks per city with a local co-writer. Cost ~$30–100/month, spiking with virality.
 - **Biggest risk:** It's hit-driven and depends on local humour you may not have for most cities; Georgia alone is small; bursts like this fade within weeks; and 100k players online at once can blow the budget.
 - **Claude:** creativity 4/10 (a copy of a fresh hit; the multi-city engine is the only new part), idea 5/10 (explosive proven demand and quick money, but each city is a gamble).
-- **You:** creativity _/10, idea _/10. Note: _
+- **You:** creativity _/10, idea _/10. Note: Dont like these
 - **Status:** new
