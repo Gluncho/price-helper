@@ -3,6 +3,20 @@
 Updated by the daily run from the owner's scores in `log.md`. Newest lessons at the top.
 Base everything here on actual ratings and notes, not guesses.
 
+## 2026-12-11 morning (3 new ratings: the 2026-12-10 evening batch)
+
+- **Last Mind Standing got his highest idea score yet: 8/9** (Claude 8/7). It is a daily game where the content
+  is rules and numbers, so there is nothing to write and nothing to moderate, and the fun is outthinking the crowd.
+  This answers his Humanest worry ("how do you moderate?") the other way round: he likes ideas where that problem
+  does not exist. Prefer games whose content generates itself and needs no moderation.
+- **Claude under-rated idea quality of fresh daily games again** by 1–2 points: Last Mind Standing 7 vs 9,
+  Other Half 7 vs 8 (same pattern as Earshot and Humanest). Raise idea scores for good daily games.
+- **Other Half 7/8, note: "the main thing is quality puzzles, I'm not sure how to create that."** He likes the
+  idea but doubts he could produce the content. Every game idea needs a concrete, believable way to produce good
+  content (generator + checker he can build), not just "templates and a solver".
+- **Babel Key: no scores, note "maybe creative and good but I just don't wanna do this."** His own wish to build it
+  matters, not only merit. Don't propose language-learning apps.
+
 ## 2026-12-10 evening (no new ratings; calibration check on the 10 rated ideas)
 
 - **Claude under-rates idea quality of novel daily games** by 1–2 points: Earshot (Claude 6, owner 8),
