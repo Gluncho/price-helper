@@ -3,6 +3,17 @@
 Updated by the daily run from the owner's scores in `log.md`. Newest lessons at the top.
 Base everything here on actual ratings and notes, not guesses.
 
+## 2026-12-11 evening (3 new verdicts: the 2026-12-11 morning batch, all "Dont like these", no scores)
+
+- **Abstract logic puzzles miss, even when they are pure reasoning.** Secret Rule (hidden rule over coloured
+  shapes; Claude 7/8) and The Big Grid (giant nonogram; Claude 7/6) were both rejected. His "work it out" taste
+  is about the *real world and real people*: ChGK questions, sounds of real places (Earshot 9/8), outthinking a
+  real crowd (Last Mind Standing 8/9), spotting real humans (Humanest 9/7). Shapes, grids and nonograms don't count.
+- **Claude's biggest miss so far:** idea 8 for Secret Rule. "Endless generated content, nothing to moderate" is
+  necessary, not sufficient: the content must also be about something he finds interesting.
+- **Copies of a fresh viral hit and shared-board fads are out** (Hometown Life, a Lagos Life copy, Claude 4/5;
+  Big Grid). Same lesson as Yesterday and settlement finder: a new mechanic on a real-world subject wins.
+
 ## 2026-12-11 morning (3 new ratings: the 2026-12-10 evening batch)
 
 - **Last Mind Standing got his highest idea score yet: 8/9** (Claude 8/7). It is a daily game where the content
